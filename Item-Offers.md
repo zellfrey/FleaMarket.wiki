@@ -46,7 +46,7 @@ Here we have the default_item_offers.json:
 
 * To add new item offers to the file, simply add new "item offer" objects into the `"itemOffers"` array. That's this thing here `"itemOffers":[`
 
-* Each item offer **needs** an `"item"` key & an `amount` key. If it does not have these, it will not be included in the item offer list
+* Each item offer **needs** an `"item"` key & an `"amount"` key. If it does not have these, it will not be included in the item offer list
 
 * Whilst you don't need `"nbt"` or `"damage"` key, it is best to have these fields if you want to include specific items in your list.
 
@@ -71,5 +71,5 @@ Here we have the default_item_offers.json:
         I:defaultUptime=20
 ```
 
-Whilst there are placeholders to fill in the gaps, there can and will be exceptions. There's nothing much I can do, unless I customise the code to work with mods and their custom uses of naming items. I won't be doing this for obvious reasons
+Whilst there are placeholders to fill in the gaps, there can and will be exceptions. There's nothing much I can do, unless I customise the code to work with mods and their custom uses of naming items. I won't be doing this for obvious reasons.
 
