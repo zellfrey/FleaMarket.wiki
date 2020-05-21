@@ -5,7 +5,7 @@ Flea market adds a command-based market mod that allows players to sell specific
 
 
 ## To Start
- * Once Flea Market has been added to the mods folder and you have restarted your server. You should find a folder located in the `config` directory named `fleamarket`.
+ * Once Flea Market has been added to the mods folder and you have restarted your server, you should find a folder located in the `config` directory named `fleamarket`.
 
 * To start the default item offer cycle execute the command `/opfm start`(ops only).
 
