@@ -48,9 +48,9 @@ Here we have the default_item_offers.json:
 
 * Each item offer **needs** an `"item"` key & an `amount` key. If it does not have these, it will not be included in the item offer list
 
-* Whilst you don't need `"nbt"` or `"damage"` key it is best to have these fields if you want to include specific items in your list.
+* Whilst you don't need `"nbt"` or `"damage"` key, it is best to have these fields if you want to include specific items in your list.
 
-* Finally, the rest of the fields that you see above can be optional for if you are feeling lazy. These values will fallback onto a default list, that can be found in the `fleamarket.cfg` file.
+* Finally, the rest of the fields that you see above can be optional if you are feeling lazy. These values will fallback onto a default list, that can be found in the `fleamarket.cfg` file.
 
 ### Default Item fields
 
