@@ -1,8 +1,8 @@
 ## Item Offers
 
-* Item Offers are a collection of items that Flea market uses for its main mechanic of selling items.
+* Item Offers are a collection of items that Flea market uses for it's main mechanic of selling items.
 
-* All item offers and lists should be located in `config/fleamarket/itemoffers`
+* All item offers should be located in `config/fleamarket/itemoffers`
 
 * You can have as many items in 1 file, or you can have multiple files containing multiple item offers
 
@@ -44,13 +44,13 @@ Here we have the default_item_offers.json:
 ```
 <br/>
 
-* To add new item offers to the file, simply add new "item offer" objects into the `"itemOffers"` array. Thats this thing here `"itemOffers":[`
+* To add new item offers to the file, simply add new "item offer" objects into the `"itemOffers"` array. That's this thing here `"itemOffers":[`
 
-* Each item offer **needs** an `"item"` key & an `amount` key. If it does not have these, it will not included them in the item offer list
+* Each item offer **needs** an `"item"` key & an `amount` key. If it does not have these, it will not be included in the item offer list
 
-* Whilst you don't need `"nbt"` or `"damage"` key it's best to have those if you want to include specific items in your list.
+* Whilst you don't need `"nbt"` or `"damage"` key it is best to have these fields if you want to include specific items in your list.
 
-* Finally, the rest of the fields that you see above can be totally optional for if you are feeling lazy. These values will fallback onto a default list, that can be found in the `fleamarket.cfg` file.
+* Finally, the rest of the fields that you see above can be optional for if you are feeling lazy. These values will fallback onto a default list, that can be found in the `fleamarket.cfg` file.
 
 ### Default Item fields
 
@@ -71,4 +71,5 @@ Here we have the default_item_offers.json:
         I:defaultUptime=20
 ```
 
+Whilst there are placeholders to fill in the gaps, there can and will be exceptions. There's nothing much I can do, unless I customise the code to work with mods and their custom uses of naming items. I won't be doing this for obvious reasons
 
