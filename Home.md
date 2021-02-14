@@ -23,3 +23,4 @@ Flea market adds a command-based market mod that allows players to sell specific
 ***
 * [Commands](https://github.com/zellfrey/FleaMarket/wiki/Commands)
 * [item Offers](https://github.com/zellfrey/FleaMarket/wiki/Item-Offers)
+* [Shop signs](https://github.com/zellfrey/FleaMarket/wiki/Shop-Signs)
