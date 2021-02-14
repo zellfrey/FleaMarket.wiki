@@ -11,10 +11,12 @@ Currently no permissions have been implemented.
 * Checks whether or not an item is currently up on offer. This uses the `"broadcastMsg"` string from the current Item offer
 
 ### `/fm sell`
-* Currently the only method to sell items to Flea market.(In future I may implement a sign store option). The player just needs to have the desired item in their inventory. Flea market isn't concerned whether you have it in your hand or not.
+* Running the command will check the player's inventory to see whether they have the required item. Flea market isn't concerned whether you have it in your hand or not.
 
 * Server admins, if you have `"Debug mode"=true` in the config. `/fm sell` will print a log in the console of items contained in the player's inventory. It's not pretty and can be overwhelming, but it should give sufficient information on items
 <br/>
+
+* **V1.3 & above:** If you have `"Physical shop sign"=true` in the config, both `/fm sell` & `/fm check` will be disabled, players are then encouraged to sell the current item at a shop sign located in the world.
 
 ---
 
@@ -39,6 +41,5 @@ Currently no permissions have been implemented.
 * If for some reason you don't like the current item offer. This command allows you to move onto the next item that is in the queue.
 
 ### `/opfm reload`
-* Reloads the `itemoffers` folder creating a new list of itemOffers. If an item is currently on offer, this will not be affected.
-* Currently this is the only method of reloading anything in the mod. More options should be coming in the future
+* Reloads the `itemoffers` folder creating a new list of itemOffers & reloads fleamarket.cfg. If an item is currently on offer, this will not be affected.
 
